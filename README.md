@@ -74,7 +74,7 @@ languages: [English, Tamil, German (basic)]
 | 🏋️ [ACTIVEA Session Planner](https://github.com/Siva-Subramaniam-DS/ACTIVEA-project) | Plans an exercise session with a genetic algorithm | Python, optimization |
 | 🎮 [Raja Rani](https://github.com/Siva-Subramaniam-DS/RajaRani) · [play](https://siva-subramaniam-ds.github.io/RajaRani/) | Browser version of the traditional Indian role-card game | React, Vite |
 
-More on my [portfolio site](https://my-portfolio-nine-omega-62.vercel.app), including GeoGreenAI and client work.
+More on my [portfolio site](https://siva-subramaniam.vercel.app/), including GeoGreenAI and client work.
 
 ## GitHub activity
 
